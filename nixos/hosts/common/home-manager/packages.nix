@@ -18,7 +18,6 @@
     lynx
     mermaid-cli
     nmap
-    opencode
     openssl
     pass
     python3
