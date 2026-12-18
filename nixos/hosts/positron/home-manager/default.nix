@@ -5,6 +5,7 @@
     ./programs
 
     ./xdg.nix
+    ./fonts.nix
     ./packages.nix
     ./rcfiles.nix
   ];
