@@ -31,5 +31,13 @@
     ];
 
     resumeDevice = "/dev/disk/by-uuid/eaa46864-ab43-4e07-8576-842ba4dd9ab7";
+
+    binfmt.registrations.windows-exe = {
+      interpreter = "${pkgs.wineWow64Packages.stable}/bin/wine";
+      magicOrExtension = "MZ";
+      recognitionType = "magic";
+      offset = 0;
+      wrapInterpreterInShell = false;
+    };
   };
 }

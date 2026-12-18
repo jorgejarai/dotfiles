@@ -96,6 +96,8 @@
     gparted
     kdePackages.kio-extras
     kdePackages.kio-fuse
+    wineWow64Packages.stable
+    winetricks
     wireshark
     zerotierone
   ];
